@@ -1,0 +1,58 @@
+{
+  "profile": "Saudi Arabia East hub-spoke NVA-ready with UAE North private bootstrap",
+  "prepared_date": "2026-11-18",
+  "package_revision": 3,
+  "updated_date": "2026-11-19",
+  "customer_word_guide": "docs/CUSTOMER-GUIDE-HUB-SPOKE-NVA-READY.docx",
+  "deployment_status": "prepared for customer testing; not Azure-deployed",
+  "active_topology": "hub_and_spoke_vnet",
+  "nva_scope": "hub, subnet and generated user-route next hop only; no appliance, HA endpoint or workload spokes",
+  "alz_powershell": "7.1.5",
+  "alz_online_latest_version_lookup": "skipped using the official narrow switch; exact local import and other requirements checks retained",
+  "terraform_cli": "1.14.9",
+  "starter": {
+    "version": "v17.7.0",
+    "commit": "971521667191010072a3e0a3d8f300a72c701c08"
+  },
+  "hub_and_spoke_root": {
+    "version": "0.17.2",
+    "commit": "a7da6e9bf6ae7a4be49ccbe47e57ce6e8efc2fb6",
+    "local_changes": [
+      "main.tf: Private DNS source redirected to ../private-dns-zones; registry version removed"
+    ]
+  },
+  "private_dns_root": {
+    "version": "0.23.2",
+    "commit": "4d2214f162806d48ea9a157de4b904f879fc61d4",
+    "local_changes": [
+      "Existing Saudi Backup geo-code mapping retained"
+    ]
+  },
+  "bootstrap_source": {
+    "repository": "https://github.com/Azure/accelerator-bootstrap-modules",
+    "commit": "7887040f5e865ba134b4108aeac7b83a397a0d5c",
+    "local_changes": [
+      "Existing CI plan, CD plan and CD apply location-validation guards retained"
+    ]
+  },
+  "alz_library": "platform/alz@2026.11.0",
+  "validation": {
+    "customer_reported_github_scenario": "verified by package owner on 2026-11-22",
+    "independent_run_or_production_security_evidence": "not supplied with publication",
+    "production_readiness": "not established"
+  },
+  "excluded": [
+    "customer tenant/subscription/organization values and credentials",
+    "output, state and saved plans",
+    "Git history, runtime logs, executables and dependency caches",
+    "the old vWAN vendor module and alternative scenario selectors"
+  ],
+  "publication": {
+    "date": "2026-11-22",
+    "status": "Customer-reported verified",
+    "verification_basis": "package-owner statement",
+    "file_change_register": "docs/FILE-CHANGES.md",
+    "runtime_configuration": "unchanged from source archive",
+    "inactive_candidate_files_omitted": []
+  }
+}

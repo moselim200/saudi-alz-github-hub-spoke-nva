@@ -1,3 +1,8 @@
+> **Region-portability revision:** Bootstrap and policy identity regions are now
+> independent customer inputs. UAE North is only the retained default.
+> Read [region selection and existing-state cautions](docs/REGION-SELECTION.md)
+> before the historical instructions below. No automatic migration or live region validation is implied.
+
 # Start testing: Saudi hub-spoke NVA-ready
 
 This package is already wired for hub-spoke NVA-ready networking. **No topology
